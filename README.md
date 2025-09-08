@@ -1,6 +1,6 @@
 #  Mapa de Balneabilidade - PB
 
-Projeto do desafio técnico (Front-end com **Bootstrap + jQuery + CSS**).  
+Projeto do desafio técnico (Front-end) da Sudema.  
 A aplicação exibe em um mapa interativo (Leaflet + OpenStreetMap) os trechos **próprios** e **impróprios** para banho.
 
 ##  Tecnologias
