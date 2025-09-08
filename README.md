@@ -1,15 +1,15 @@
-# 🌊 Mapa de Balneabilidade - PB
+#  Mapa de Balneabilidade - PB
 
 Projeto do desafio técnico (Front-end com **Bootstrap + jQuery + CSS**).  
 A aplicação exibe em um mapa interativo (Leaflet + OpenStreetMap) os trechos **próprios** e **impróprios** para banho.
 
-## 🚀 Tecnologias
+##  Tecnologias
 - jQuery
 - Bootstrap 5
 - Leaflet + OpenStreetMap
 - PHP (proxy para contornar CORS)
 
-## 📂 Estrutura
+##  Estrutura
 ```
 balneabilidade-mapa/
 ├─ index.html              # Página principal
@@ -22,8 +22,8 @@ balneabilidade-mapa/
 └─ README.md
 ```
 
-## ▶️ Como rodar (Windows/PowerShell)
-1. Instale o PHP (se ainda não tiver).
+##  Como rodar (Windows/PowerShell)
+1. Instalar o PHP
 2. No terminal, dentro da pasta do projeto:
    ```powershell
    php -S localhost:8080
